@@ -14,17 +14,21 @@
 
 ### 5. Direcciones IP de las interfaces de red de los nodos terminales con el protocolo DHCP:
 
--> Red “Campus”: 191.50+X.0.0/16. Considere la información de red de la Tabla 1 y que cada VLAN requiere 254 clientes.
+** Red “Campus” 191.50+X.0.0/16:**
 
-b. WAN (enlace seriales y Cloud): 12.130.2+X.0/24.
+** WAN 12.130.2+X.0/24:**
 
-c. LAN de servidores: 209.175.100+X.0/24.
+** LAN de servidores 209.175.100+X.0/24:**
 
-### 6. 
-###
-###
-###
-###
+### 6. Configuración de las LANs:
+
+### 7. Acceso a la pagina web:
+
+### 8. Conexión a la Interfaz grafica desde los nodos terminales:
+
+### 9. Los PCs de la red “Campus” deben correr un script cliente:
+
+### 10. Tabla de Direccionamiento
 
 ## Análisis:
 
