@@ -14,11 +14,11 @@
 
 ### 5. Direcciones IP de las interfaces de red de los nodos terminales con el protocolo DHCP:
 
-** Red “Campus” 191.50+X.0.0/16:**
+**Red “Campus” 191.50+X.0.0/16:**
 
-** WAN 12.130.2+X.0/24:**
+**WAN 12.130.2+X.0/24:**
 
-** LAN de servidores 209.175.100+X.0/24:**
+**LAN de servidores 209.175.100+X.0/24:**
 
 ### 6. Configuración de las LANs:
 
