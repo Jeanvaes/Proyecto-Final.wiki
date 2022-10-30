@@ -22,6 +22,10 @@ Este proyecto final busca que el estudiante ponga en práctica todos los concept
 
 ### 3. PVRST y 802.1Q trunking en las LAN:
 
+Lo que se busca al implementar el per-VLAN rapid spanning tree (PVRST) es una convinación entre per-VLAN spanning tree (PVST) y Rapid Spanning Tree Protocol (RSTP) [1] es crear un numero de conexiones redundantes de modo tal que si una dirección activa se cae estas se activen y la topología de red se pueda volver a configurar de manera adecuada. El RSTP especificado en IEEE 802.1w tiene entre sus puntos fuertes el echo de que reduce significativamente el tiempo de convergencia entre el cambio de topologías.  
+![image](https://user-images.githubusercontent.com/84819474/198896643-5d05cc16-d124-466b-8fad-ec480aa5bcb1.png)
+
+
 ### 4. Enrutamiento RIPv2 en las interfaces de routers:
 
 ### 5. Direcciones IP de las interfaces de red de los nodos terminales con el protocolo DHCP:
