@@ -102,7 +102,11 @@ Switch4: [Switch4_running-config.txt](https://github.com/Jeanvaes/Proyecto-Final
 
 ## Análisis:
 
+Para este laboratorio presentamos ciertas dificultades con la configuración tanto de la red de Mi Casa como con la de oficinas. Esto seguramente por que poseían una distribución de red que no frecuentamos mucho a lo largo del semestre. En el caso de la primera red, la de nuestra casa inteligente, tenia un tipo de res (Privada/Publica) distinto al resto de red global, por tanto Cisco no estaba permitiendo que pudiéramos controlar los dispositivos inteligentes (IoT? a través de cualquier dispositivo en la red. Por otro lado, tuvimos una variedad de problemas con la creación de las vlan del área de oficinas ya que si bien teníamos las dos vlan creadas de manera efectiva al momento de conectar los dispositivos estos tomaban datos de las dos vlan por medio del DHCP.
+
 ## Conclusión:
+
+Para finalizar, pudimos darnos cuenta a través de este laboratorio el manejo optimo de red. utilizamos todos los tipos de topología que usamos a lo largo del semestre para crear una red compleja que funciona de manera optima y desde la cual podemos hacer uso de todos los dispositivos de red, adicionalmente pudimos crear una pagina web accesible desde todos los nodos terminales.
 
 ## Referencias: 
 
