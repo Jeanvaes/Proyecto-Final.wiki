@@ -52,11 +52,43 @@ Finalmente guardamos los cambios con el comando “copy running-config startup-c
 
 ### 5. Direcciones IP de las interfaces de red de los nodos terminales con el protocolo DHCP:
 
-**Red “Campus” 191.50+X.0.0/16:**
+#### Red “Campus” 191.50+X.0.0/16:
 
-**WAN 12.130.2+X.0/24:**
+Para dividir las redes nos basamos en la siguiente tabla de asignaciones de VLANs:
 
-**LAN de servidores 209.175.100+X.0/24:**
+![image](https://user-images.githubusercontent.com/99001433/198906752-6e41ab32-2c2d-4c3d-8eff-77111f88d971.png)
+
+#### WAN 12.130.2+X.0/24:
+
+Dado el espacio de direcciones IP 12.130.3.0/24, planteamos una división de redes de tal forma que cada subred cuente con 2 clientes.
+
+- El espacio de red nos indica que 24 bits son usados para la porción de red, lo que significa que la máscara de subred original es 255.255.255.0.
+- Primero pasamos el número de hosts (2) a binario, teniendo 10, al ser 2 bits los necesarios para representar el número 2 tenemos que reservar 2 bits para el host
+- Para crear la nueva máscara de subred representamos los últimos 2 bits con ceros ya que es la porción del host de la dirección IP, y los 6 bits anteriores a estos los reemplazamos por unos, siendo esta la porción de las VLANs. Teniendo así como máscara de subred 255.255.255.11111100 o 255.255.255.252.
+- Podemos calcular la cantidad de subredes disponibles con este espacio de red usando la operación 2^6 = 64; para el caso de los hosts, mediante la operación 2^2-2 podemos ver que cada VLAN puede tener hasta 2 hosts.
+
+Teniendo así los siguientes espacios para las VLANs a utilizar:
+
+- 12.130.3.0 - 12.130.3.3
+- 12.130.3.4 - 12.130.3.7
+- 12.130.3.8 - 12.130.3.11
+- ...
+
+#### LAN de servidores 209.175.100+X.0/24:
+
+Dado el espacio de direcciones IP 209.175.101.0/24, planteamos una división de redes de tal forma que cada VLAN cuente con 30 clientes mínimo.
+
+- El espacio de red nos indica que 24 bits son usados para la porción de red, lo que significa que la máscara de subred original es 255.255.255.0.
+- Primero pasamos el número de hosts (30) a binario, teniendo 11110, al ser 5 bits los necesarios para representar el número 30 tenemos que reservar 5 bits para el host
+- Para crear la nueva máscara de subred representamos los últimos 5 bits con ceros ya que es la porción del host de la dirección IP, y los 3 bits anteriores a estos los reemplazamos por unos. Teniendo así como máscara de subred 255.255.255.11100000 o 255.255.224.0.
+- Podemos calcular la cantidad de subredes disponibles con este espacio de red usando la operación 2^3 = 8; para el caso de los hosts, mediante la operación 2^5-2 podemos ver que cada VLAN puede tener hasta 30 hosts.
+
+Teniendo así los siguientes espacios para las VLANs a utilizar:
+
+- 209.175.101.0 - 209.175.101.31
+- 209.175.101.32 - 209.175.101.63
+- 209.175.101.64 - 209.175.101.95
+- ...
 
 ### 6. Configuración de las LANs:
 
