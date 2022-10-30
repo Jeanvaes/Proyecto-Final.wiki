@@ -67,7 +67,7 @@ Servidor:
 
 R1: [R1_running-config.txt](https://github.com/Jeanvaes/Proyecto-Final/files/9896956/R1_running-config.txt)
 
-R2:[R2_running-config.txt](https://github.com/Jeanvaes/Proyecto-Final/files/9896957/R2_running-config.txt)
+R2: [R2_running-config.txt](https://github.com/Jeanvaes/Proyecto-Final/files/9896957/R2_running-config.txt)
 
 Router1: [Router1_running-config.txt](https://github.com/Jeanvaes/Proyecto-Final/files/9896958/Router1_running-config.txt)
 
