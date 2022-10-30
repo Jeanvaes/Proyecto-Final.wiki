@@ -12,7 +12,7 @@ Este proyecto final busca que el estudiante ponga en práctica todos los concept
 ![image](https://user-images.githubusercontent.com/84819474/198795039-93d7892d-c06c-4d12-8e09-a588633c43a2.png)
 
 ### 2. Comunicación entre los usuarios pertenecientes a VLANs diferentes en la red “Campus":
-![image](https://user-images.githubusercontent.com/84819474/198893196-3011b3a6-2e34-4b1a-a348-67f62b487fcb.png)
+![image](https://user-images.githubusercontent.com/84819474/198893231-b7caf575-d54b-4783-a8e7-f8e0a9168093.png)
 
 ### 3. PVRST y 802.1Q trunking en las LAN:
 
