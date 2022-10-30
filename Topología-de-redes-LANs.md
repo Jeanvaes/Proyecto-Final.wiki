@@ -66,6 +66,25 @@ Servidor:
 
 **Archivos de Configuración Dispositivos de Red:**
 
+R1: [R1_running-config.txt](https://github.com/Jeanvaes/Proyecto-Final/files/9896956/R1_running-config.txt)
+
+R2:[R2_running-config.txt](https://github.com/Jeanvaes/Proyecto-Final/files/9896957/R2_running-config.txt)
+
+Router1: [Router1_running-config.txt](https://github.com/Jeanvaes/Proyecto-Final/files/9896958/Router1_running-config.txt)
+
+SW-1: [SW-1_running-config.txt](https://github.com/Jeanvaes/Proyecto-Final/files/9896959/SW-1_running-config.txt)
+
+Switch0: [Switch0_running-config.txt](https://github.com/Jeanvaes/Proyecto-Final/files/9896960/Switch0_running-config.txt)
+
+Switch1: [Switch1_running-config.txt](https://github.com/Jeanvaes/Proyecto-Final/files/9896961/Switch1_running-config.txt)
+
+Switch2: [Switch2_running-config.txt](https://github.com/Jeanvaes/Proyecto-Final/files/9896962/Switch2_running-config.txt)
+
+Switch3: [Switch3_running-config.txt](https://github.com/Jeanvaes/Proyecto-Final/files/9896963/Switch3_running-config.txt)
+
+Switch4: [Switch4_running-config.txt](https://github.com/Jeanvaes/Proyecto-Final/files/9896964/Switch4_running-config.txt)
+
+**Tabla de Direccionamiento:**
 
 ![image](https://user-images.githubusercontent.com/84819474/198903917-58575127-d16c-471a-b006-04e7a479cc2c.png)
 
