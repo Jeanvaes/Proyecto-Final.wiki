@@ -23,7 +23,10 @@ Este proyecto final busca que el estudiante ponga en práctica todos los concept
 ### 3. PVRST y 802.1Q trunking en las LAN:
 
 Lo que se busca al implementar el per-VLAN rapid spanning tree (PVRST) [1] es una convinación entre per-VLAN spanning tree (PVST) y Rapid Spanning Tree Protocol (RSTP) [2] es crear un numero de conexiones redundantes de modo tal que si una dirección activa se cae estas se activen y la topología de red se pueda volver a configurar de manera adecuada. El RSTP especificado en IEEE 802.1w tiene entre sus puntos fuertes el echo de que reduce significativamente el tiempo de convergencia entre el cambio de topologías.  
+
 ![image](https://user-images.githubusercontent.com/84819474/198896643-5d05cc16-d124-466b-8fad-ec480aa5bcb1.png)
+
+Para la parte de trunking encapsulación operativa 802.1Q optamos por configurar las interfaces Fa 0/2, Fa 0/3 y Fa 0/4 de esta manera estos puertos podrán ser utilizados por las vlan (1) default, (20) Estudiantes, (35) Biblioteca,(40) CuerpoDocente/Personal y (55) ServicioTecnico de manera que puedan comunicarse los computadores de la misma vlan sin importar si están en distintos switches.
 
 ![image](https://user-images.githubusercontent.com/84819474/198897639-854fc355-b701-49e3-9f5a-dd4a4bc75a89.png)
 
