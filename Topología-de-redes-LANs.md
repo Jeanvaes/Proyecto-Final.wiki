@@ -37,6 +37,19 @@ Igualmente para el caso de la red de oficinas los puertos trukados son los Gig1/
 
 ### 4. Enrutamiento RIPv2 en las interfaces de routers:
 
+Se configuró en todos los routers el enrutamiento RIPv2 con el objetivo de que cada router conozca las direcciones IP de los dispositivos conectados a este como de los dispositivos que estén conectados a otros routers.
+
+Los comandos a usar para configurar RIPv2 en cada router son:
+
+- R1>enable
+- R1#configure terminal
+- R1(config)#router rip
+- R1(config-router)#version 2
+- R1(config-router)#no auto-summary
+- R1(config-router)#network [ip], donde en el campo [ip] lo reemplazamos por las direcciones ip que conoce el router que estemos configurando
+
+Finalmente guardamos los cambios con el comando “copy running-config startup-config”
+
 ### 5. Direcciones IP de las interfaces de red de los nodos terminales con el protocolo DHCP:
 
 **Red “Campus” 191.50+X.0.0/16:**
