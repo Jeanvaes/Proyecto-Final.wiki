@@ -4,6 +4,8 @@ Este proyecto final busca que el estudiante ponga en práctica todos los concept
 
 ## Topología:
 
+![image](https://user-images.githubusercontent.com/84819474/198900711-0e3c394e-962e-4da4-8100-8a0ba95c8fb3.png)
+
 ## Procedimiento:
 
 ### 1. Comunicación entre los usuarios de la misma VLAN en la red “Campus”:
