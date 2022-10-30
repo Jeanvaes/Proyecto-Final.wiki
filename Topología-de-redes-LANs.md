@@ -56,12 +56,11 @@ Igualmente para el caso de la red de oficinas los puertos trukados son los Gig1/
 
 Script Cliente desde el PC15:
 
-![image](https://user-images.githubusercontent.com/84819474/198901021-32ecdb63-779d-43cb-a9ca-c3238ea14851.png)
+![image](https://user-images.githubusercontent.com/84819474/198901836-7a175dde-ca01-4aac-9170-cb1149aafd65.png)
 
 Servidor:
 
-![image](https://user-images.githubusercontent.com/84819474/198901056-fb87a7f1-407a-40b6-b740-4f58a1b22dde.png)
-
+![image](https://user-images.githubusercontent.com/84819474/198901849-07af8093-30fd-4ddf-b07a-e8aa1b345fc6.png)
 
 ### 10. Tabla de Direccionamiento
 
