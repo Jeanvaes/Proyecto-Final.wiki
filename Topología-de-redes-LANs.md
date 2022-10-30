@@ -54,6 +54,15 @@ Igualmente para el caso de la red de oficinas los puertos trukados son los Gig1/
 
 ### 9. Los PCs de la red “Campus” deben correr un script cliente:
 
+Script Cliente desde el PC15:
+
+![image](https://user-images.githubusercontent.com/84819474/198901021-32ecdb63-779d-43cb-a9ca-c3238ea14851.png)
+
+Servidor:
+
+![image](https://user-images.githubusercontent.com/84819474/198901056-fb87a7f1-407a-40b6-b740-4f58a1b22dde.png)
+
+
 ### 10. Tabla de Direccionamiento
 
 ## Análisis:
