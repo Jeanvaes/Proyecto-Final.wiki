@@ -64,6 +64,8 @@ Servidor:
 
 ### 10. Tabla de Direccionamiento
 
+![image](https://user-images.githubusercontent.com/84819474/198903917-58575127-d16c-471a-b006-04e7a479cc2c.png)
+
 ## Análisis:
 
 ## Conclusión:
