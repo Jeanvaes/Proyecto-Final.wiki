@@ -7,12 +7,17 @@ Este proyecto final busca que el estudiante ponga en práctica todos los concept
 ## Procedimiento:
 
 ### 1. Comunicación entre los usuarios de la misma VLAN en la red “Campus”:
-![image](https://user-images.githubusercontent.com/84819474/198893306-63488f13-7e14-42de-8349-40ad8a93ae96.png)
+
+![image](https://user-images.githubusercontent.com/84819474/198795039-93d7892d-c06c-4d12-8e09-a588633c43a2.png)
 ![image](https://user-images.githubusercontent.com/84819474/198794882-29abcc0d-6926-461c-af5d-62d9bf69e28a.png)
 ![image](https://user-images.githubusercontent.com/84819474/198794979-9f9aa36d-a2dc-4f20-839a-f11fab7ec21f.png)
-![image](https://user-images.githubusercontent.com/84819474/198795039-93d7892d-c06c-4d12-8e09-a588633c43a2.png)
+![image](https://user-images.githubusercontent.com/84819474/198893306-63488f13-7e14-42de-8349-40ad8a93ae96.png)
 
 ### 2. Comunicación entre los usuarios pertenecientes a VLANs diferentes en la red “Campus":
+
+![image](https://user-images.githubusercontent.com/84819474/198893627-8e1ea30d-e7d5-46d0-bf0a-f5ee9980c34e.png)
+![image](https://user-images.githubusercontent.com/84819474/198893596-362c8c2f-0a14-4ede-85fd-acf8b4d53e43.png)
+![image](https://user-images.githubusercontent.com/84819474/198893614-4d0ab8a7-f9cd-4ac5-8af1-204011232232.png)
 ![image](https://user-images.githubusercontent.com/84819474/198893231-b7caf575-d54b-4783-a8e7-f8e0a9168093.png)
 
 ### 3. PVRST y 802.1Q trunking en las LAN:
