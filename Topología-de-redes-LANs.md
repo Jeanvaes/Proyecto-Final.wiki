@@ -30,6 +30,10 @@ Para la parte de trunking encapsulación operativa 802.1Q optamos por configurar
 
 ![image](https://user-images.githubusercontent.com/84819474/198897639-854fc355-b701-49e3-9f5a-dd4a4bc75a89.png)
 
+Igualmente para el caso de la red de oficinas los puertos trukados son los Gig1/0/1 y Gig1/0/2 para las vlans (1) default, (5) Wireless-Clients y (200)  WLC-management
+
+![image](https://user-images.githubusercontent.com/84819474/198899388-2ea68a8a-07c6-4332-840d-91817258301f.png)
+
 ### 4. Enrutamiento RIPv2 en las interfaces de routers:
 
 ### 5. Direcciones IP de las interfaces de red de los nodos terminales con el protocolo DHCP:
