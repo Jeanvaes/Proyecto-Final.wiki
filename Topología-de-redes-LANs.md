@@ -97,5 +97,7 @@ Switch4: [Switch4_running-config.txt](https://github.com/Jeanvaes/Proyecto-Final
 
 [2] Cisco. "Understanding Rapid Spanning Tree Protocol (802.1w)". Cisco. https://www.cisco.com/c/en/us/support/docs/lan-switching/spanning-tree-protocol/24062-146.html (Accedido: Oct. 25, 2022)
 
-[2] Cisco. "Understanding Rapid Spanning Tree Protocol (802.1w)". Cisco. https://www.cisco.com/c/en/us/support/docs/lan-switching/spanning-tree-protocol/24062-146.html (Accedido: Oct. 25, 2022)
+[3] L. Fernández. "Así puedes configurar un enlace trunk en un switch gestionable". Redes Zone. https://www.redeszone.net/tutoriales/redes-cable/configurar-enlace-troncal-switch/ (Accedido: Oct. 25, 2022)
+
+[4] O. Gerometta. "Verificación de enlaces troncales en switches Catalyst". Mis Libros de Networking. http://librosnetworking.blogspot.com/2018/09/verificacion-de-enlaces-troncales-en.html (Accedido: Oct. 25, 2022)
 
