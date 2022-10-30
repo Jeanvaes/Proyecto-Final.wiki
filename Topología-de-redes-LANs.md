@@ -28,8 +28,7 @@ Lo que se busca al implementar el per-VLAN rapid spanning tree (PVRST) [1] es un
 
 ![image](https://user-images.githubusercontent.com/84819474/198896643-5d05cc16-d124-466b-8fad-ec480aa5bcb1.png)
 
-Para la parte de trunking encapsulación operativa 802.1Q optamos por configurar las interfaces Fa 0/2, Fa 0/3 y Fa 0/4 de esta manera estos puertos podrán ser utilizados por las vlan (1) default, (20) Estudiantes, (35) Biblioteca,(40) CuerpoDocente/Personal y (55) ServicioTecnico de manera que puedan comunicarse los computadores de la misma vlan sin importar si están en distintos switches.
-
+Para la parte de trunking encapsulación operativa 802.1Q [3] optamos por configurar las interfaces Fa 0/2, Fa 0/3 y Fa 0/4 de esta manera estos puertos podrán ser utilizados por las vlan (1) default, (20) Estudiantes, (35) Biblioteca,(40) CuerpoDocente/Personal y (55) ServicioTecnico de manera que puedan comunicarse los computadores de la misma vlan sin importar si están en distintos switches, esto como se ve en la imagen gracias al comando _show interfaces trunk_ [4]:
 ![image](https://user-images.githubusercontent.com/84819474/198897639-854fc355-b701-49e3-9f5a-dd4a4bc75a89.png)
 
 Igualmente para el caso de la red de oficinas los puertos trukados son los Gig1/0/1 y Gig1/0/2 para las vlans (1) default, (5) Wireless-Clients y (200)  WLC-management
@@ -98,4 +97,5 @@ Switch4: [Switch4_running-config.txt](https://github.com/Jeanvaes/Proyecto-Final
 
 [2] Cisco. "Understanding Rapid Spanning Tree Protocol (802.1w)". Cisco. https://www.cisco.com/c/en/us/support/docs/lan-switching/spanning-tree-protocol/24062-146.html (Accedido: Oct. 25, 2022)
 
+[2] Cisco. "Understanding Rapid Spanning Tree Protocol (802.1w)". Cisco. https://www.cisco.com/c/en/us/support/docs/lan-switching/spanning-tree-protocol/24062-146.html (Accedido: Oct. 25, 2022)
 
