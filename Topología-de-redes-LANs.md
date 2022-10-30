@@ -22,9 +22,10 @@ Este proyecto final busca que el estudiante ponga en práctica todos los concept
 
 ### 3. PVRST y 802.1Q trunking en las LAN:
 
-Lo que se busca al implementar el per-VLAN rapid spanning tree (PVRST) es una convinación entre per-VLAN spanning tree (PVST) y Rapid Spanning Tree Protocol (RSTP) [1] es crear un numero de conexiones redundantes de modo tal que si una dirección activa se cae estas se activen y la topología de red se pueda volver a configurar de manera adecuada. El RSTP especificado en IEEE 802.1w tiene entre sus puntos fuertes el echo de que reduce significativamente el tiempo de convergencia entre el cambio de topologías.  
+Lo que se busca al implementar el per-VLAN rapid spanning tree (PVRST) [1] es una convinación entre per-VLAN spanning tree (PVST) y Rapid Spanning Tree Protocol (RSTP) [2] es crear un numero de conexiones redundantes de modo tal que si una dirección activa se cae estas se activen y la topología de red se pueda volver a configurar de manera adecuada. El RSTP especificado en IEEE 802.1w tiene entre sus puntos fuertes el echo de que reduce significativamente el tiempo de convergencia entre el cambio de topologías.  
 ![image](https://user-images.githubusercontent.com/84819474/198896643-5d05cc16-d124-466b-8fad-ec480aa5bcb1.png)
 
+![image](https://user-images.githubusercontent.com/84819474/198897639-854fc355-b701-49e3-9f5a-dd4a4bc75a89.png)
 
 ### 4. Enrutamiento RIPv2 en las interfaces de routers:
 
@@ -51,3 +52,9 @@ Lo que se busca al implementar el per-VLAN rapid spanning tree (PVRST) es una co
 ## Conclusión:
 
 ## Referencias: 
+
+[1] CommScope. "PVRST compatibility". CommScope. https://docs.commscope.com/bundle/fastiron-08090-l2guide/page/GUID-7809E941-B953-4ABC-AA18-C6D46EC021C0.html (Accedido: Oct. 25, 2022)
+
+[2] Cisco. "Understanding Rapid Spanning Tree Protocol (802.1w)". Cisco. https://www.cisco.com/c/en/us/support/docs/lan-switching/spanning-tree-protocol/24062-146.html (Accedido: Oct. 25, 2022)
+
+
