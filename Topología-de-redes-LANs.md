@@ -195,8 +195,20 @@ Switch4: [Switch4_running-config.txt](https://github.com/Jeanvaes/Proyecto-Final
 ![image](https://user-images.githubusercontent.com/84819474/198946704-94c8ef20-02c5-4212-b900-6120030b0e7a.png)
 ![image](https://user-images.githubusercontent.com/84819474/198946824-b32c3c57-650d-468f-8a8d-cb0e33f61ae2.png)
 ![image](https://user-images.githubusercontent.com/84819474/198946984-1e28a666-5519-455d-85fe-8161f0dd4edf.png)
-![image](https://user-images.githubusercontent.com/84819474/198947609-666c80ed-58bc-48b3-86f3-2cf5fa8396b9.png)
 
+**Desde los nodos terminales hasta los dispositivos IoT:**
+
+![image](https://user-images.githubusercontent.com/84819474/198948306-e01ed3dc-8788-4bfb-b3ed-2a1ef30e9aac.png)
+![image](https://user-images.githubusercontent.com/84819474/198948351-b085c499-cc9a-40c0-91e9-4f3cfc70d0a7.png)
+![image](https://user-images.githubusercontent.com/84819474/198948373-79ad85cb-3c6e-4a69-b3cb-6d82c3c3bef7.png)
+![image](https://user-images.githubusercontent.com/84819474/198948390-c1167a6e-a960-4710-a6e5-3613293a5d0a.png)
+
+**Flujo entre los paquetes Users y Server de las redes Campus y Servidores respectivamente:**
+
+![image](https://user-images.githubusercontent.com/84819474/198949479-872ffa8f-83b6-488b-98dd-4eaca871b341.png)
+![image](https://user-images.githubusercontent.com/84819474/198949491-e1892830-41ec-495e-a424-4c15d8b32a55.png)
+![image](https://user-images.githubusercontent.com/84819474/198949501-a66edb86-5cd4-4152-9d95-4d43835190a6.png)
+![image](https://user-images.githubusercontent.com/84819474/198949516-17686ce0-1162-4451-9f01-0f44ec64cf41.png)
 
 Para este laboratorio presentamos ciertas dificultades con la configuración tanto de la red de Mi Casa como con la de oficinas. Esto seguramente por que poseían una distribución de red que no frecuentamos mucho a lo largo del semestre. En el caso de la primera red, la de nuestra casa inteligente, tenia un tipo de res (Privada/Publica) distinto al resto de red global, por tanto Cisco no estaba permitiendo que pudiéramos controlar los dispositivos inteligentes (IoT? a través de cualquier dispositivo en la red. Por otro lado, tuvimos una variedad de problemas con la creación de las vlan del área de oficinas ya que si bien teníamos las dos vlan creadas de manera efectiva al momento de conectar los dispositivos estos tomaban datos de las dos vlan por medio del DHCP.
 
