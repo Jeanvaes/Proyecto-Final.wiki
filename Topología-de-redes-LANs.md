@@ -106,6 +106,22 @@ Teniendo así los siguientes espacios para las VLANs a utilizar:
 
 ### 6. Configuración de las LANs:
 
+Para la LAN ‘Mi casa “Inteligente”’, se tuvo en cuenta la información de la siguiente tabla para su configuración.
+
+![image](https://user-images.githubusercontent.com/99001433/198913054-5bbd0a17-499f-4684-be07-38aef348e633.png)
+
+Donde todos los dispositivos IoT se conectan a un Home Gateway de forma inalámbrica con el protocolo DHCP y un PC conectado por cable de cobre directo.
+
+Mientras que para la WLAN “Oficinas” se tuvo en cuenta la siguiente tabla para realizar la configuración:
+
+![image](https://user-images.githubusercontent.com/99001433/198913078-35bec8b0-2f30-47e1-8151-2aef98b4263a.png)
+
+Donde existen 2 VLANs: (VLAN 5: 192.168.6.0/24) y (VLAN 200: 192.168.201.0/24).
+
+El procedimiento realizado para dichas configuraciones consistió en crear una interfaz y una WAN donde se configura esta interfaz, el protocolo DHCP y las VLANs.
+
+Así mismo se crea un grupo de dispositivos pertenecientes a la VLAN 5 conectados a un Access Point, siendo estos 3 laptops, 1 tablet y 1 smartphone.
+
 ### 7. Acceso a la pagina web:
 
 ### 8. Conexión a la Interfaz grafica desde los nodos terminales:
