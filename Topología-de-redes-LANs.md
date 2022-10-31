@@ -1,4 +1,4 @@
-## Introducción:
+# Introducción:
 
 Este proyecto final busca que el estudiante ponga en práctica todos los conceptos adquiridos durante la asignatura y fortalezca sus habilidades de resolución de problemas e investigación, configuración e implementación de redes y tecnologías LAN e interconexión utilizando la sala de redes emulada en Packet Tracer.
 
@@ -6,23 +6,23 @@ Este proyecto final busca que el estudiante ponga en práctica todos los concept
 
 ![image](https://user-images.githubusercontent.com/84819474/198900711-0e3c394e-962e-4da4-8100-8a0ba95c8fb3.png)
 
-## Procedimiento:
+# Procedimiento:
 
-### 1. Comunicación entre los usuarios de la misma VLAN en la red “Campus”:
+## 1. Comunicación entre los usuarios de la misma VLAN en la red “Campus”:
 
 ![image](https://user-images.githubusercontent.com/84819474/198795039-93d7892d-c06c-4d12-8e09-a588633c43a2.png)
 ![image](https://user-images.githubusercontent.com/84819474/198794882-29abcc0d-6926-461c-af5d-62d9bf69e28a.png)
 ![image](https://user-images.githubusercontent.com/84819474/198794979-9f9aa36d-a2dc-4f20-839a-f11fab7ec21f.png)
 ![image](https://user-images.githubusercontent.com/84819474/198893306-63488f13-7e14-42de-8349-40ad8a93ae96.png)
 
-### 2. Comunicación entre los usuarios pertenecientes a VLANs diferentes en la red “Campus":
+## 2. Comunicación entre los usuarios pertenecientes a VLANs diferentes en la red “Campus":
 
 ![image](https://user-images.githubusercontent.com/84819474/198893627-8e1ea30d-e7d5-46d0-bf0a-f5ee9980c34e.png)
 ![image](https://user-images.githubusercontent.com/84819474/198893596-362c8c2f-0a14-4ede-85fd-acf8b4d53e43.png)
 ![image](https://user-images.githubusercontent.com/84819474/198893614-4d0ab8a7-f9cd-4ac5-8af1-204011232232.png)
 ![image](https://user-images.githubusercontent.com/84819474/198893231-b7caf575-d54b-4783-a8e7-f8e0a9168093.png)
 
-### 3. PVRST y 802.1Q trunking en las LAN:
+## 3. PVRST y 802.1Q trunking en las LAN:
 
 Lo que se busca al implementar el per-VLAN rapid spanning tree (PVRST) [1] es una convinación entre per-VLAN spanning tree (PVST) y Rapid Spanning Tree Protocol (RSTP) [2] es crear un numero de conexiones redundantes de modo tal que si una dirección activa se cae estas se activen y la topología de red se pueda volver a configurar de manera adecuada. El RSTP especificado en IEEE 802.1w tiene entre sus puntos fuertes el echo de que reduce significativamente el tiempo de convergencia entre el cambio de topologías.  
 
@@ -35,7 +35,7 @@ Igualmente para el caso de la red de oficinas los puertos trukados son los Gig1/
 
 ![image](https://user-images.githubusercontent.com/84819474/198899388-2ea68a8a-07c6-4332-840d-91817258301f.png)
 
-### 4. Enrutamiento RIPv2 en las interfaces de routers:
+## 4. Enrutamiento RIPv2 en las interfaces de routers:
 
 Se configuró en todos los routers el enrutamiento RIPv2 con el objetivo de que cada router conozca las direcciones IP de los dispositivos conectados a este como de los dispositivos que estén conectados a otros routers.
 
@@ -50,9 +50,9 @@ Los comandos a usar para configurar RIPv2 en cada router son:
 
 Finalmente guardamos los cambios con el comando “copy running-config startup-config”
 
-### 5. Direcciones IP de las interfaces de red de los nodos terminales con el protocolo DHCP:
+## 5. Direcciones IP de las interfaces de red de los nodos terminales con el protocolo DHCP:
 
-#### Red “Campus” 191.50+X.0.0/16:
+### Red “Campus” 191.50+X.0.0/16:
 
 Para dividir las redes nos basamos en la siguiente tabla de asignaciones de VLANs:
 
@@ -72,7 +72,7 @@ Teniendo así los siguientes espacios para las VLANs a utilizar:
 - 191.51.2.0 - 191.51.2.255
 - ...
 
-#### WAN 12.130.2+X.0/24:
+### WAN 12.130.2+X.0/24:
 
 Dado el espacio de direcciones IP 12.130.3.0/24, planteamos una división de redes de tal forma que cada subred cuente con 2 clientes.
 
@@ -88,7 +88,7 @@ Teniendo así los siguientes espacios para las VLANs a utilizar:
 - 12.130.3.8 - 12.130.3.11
 - ...
 
-#### LAN de servidores 209.175.100+X.0/24:
+### LAN de servidores 209.175.100+X.0/24:
 
 Dado el espacio de direcciones IP 209.175.101.0/24, planteamos una división de redes de tal forma que cada VLAN cuente con 30 clientes mínimo.
 
@@ -104,7 +104,7 @@ Teniendo así los siguientes espacios para las VLANs a utilizar:
 - 209.175.101.64 - 209.175.101.95
 - ...
 
-### 6. Configuración de las LANs:
+## 6. Configuración de las LANs:
 
 Para la LAN ‘Mi casa “Inteligente”’, se tuvo en cuenta la información de la siguiente tabla para su configuración:
 
@@ -122,7 +122,7 @@ El procedimiento realizado para dichas configuraciones consistió en crear una i
 
 Así mismo se crea un grupo de dispositivos pertenecientes a la VLAN 5 conectados a un Access Point, siendo estos 3 laptops, 1 tablet y 1 smartphone.
 
-### 7. Acceso a la pagina web:
+## 7. Acceso a la pagina web:
 
 Para crear poder acceder a una página web desde cualquier red de la topología, se creó un Servidor Web en la red “Servidores” donde se alojan los componentes HTTP que permiten el funcionamiento de la página, (en este caso archivos html y css), de igual manera se configura un Servidor DNS que sirve para traducir la URL de la página la cual es [www.jedielui.net](http://www.jedielui.net/), ingresada en cualquier navegador a la dirección IP del Servidor Web, que es 209.175.101.2.
 
@@ -134,7 +134,7 @@ Podemos comprobar el acceso a la página ingresando la URL de la página web en 
 
 ![image](https://user-images.githubusercontent.com/99001433/198930955-bae5676f-dd6d-42bd-a857-68d276e89ba0.png)
 
-### 8. Conexión a la Interfaz grafica IoT desde los nodos terminales:
+## 8. Conexión a la Interfaz grafica IoT desde los nodos terminales:
 
 Debido a un error, sólo es posible acceder a la interfaz de gestión de dispositivos IoT desde la red ‘Mi casa “Inteligente”’ y no desde las otras redes, posiblemente debido a que la dirección del Home Gateway que debe ser pública, el programa la toma como privada al acceder desde otra red y no permite su conexión.
 
@@ -150,7 +150,7 @@ Mientras que desde el PC1 de la red “Campus” no es posible acceder:
 
 ![image](https://user-images.githubusercontent.com/99001433/198932417-df5183c9-1dbe-4984-b0a5-d39d6bbe8c04.png)
 
-### 9. Los PCs de la red “Campus” deben correr un script cliente:
+## 9. Los PCs de la red “Campus” deben correr un script cliente:
 
 Script Cliente desde el PC15:
 
@@ -160,7 +160,7 @@ Servidor:
 
 ![image](https://user-images.githubusercontent.com/84819474/198901849-07af8093-30fd-4ddf-b07a-e8aa1b345fc6.png)
 
-### 10. Tabla de Direccionamiento
+## 10. Tabla de Direccionamiento
 
 **Archivos de Configuración Dispositivos de Red:**
 
@@ -186,15 +186,15 @@ Switch4: [Switch4_running-config.txt](https://github.com/Jeanvaes/Proyecto-Final
 
 ![image](https://user-images.githubusercontent.com/84819474/198903917-58575127-d16c-471a-b006-04e7a479cc2c.png)
 
-## Análisis:
+# Análisis:
 
 Para este laboratorio presentamos ciertas dificultades con la configuración tanto de la red de Mi Casa como con la de oficinas. Esto seguramente por que poseían una distribución de red que no frecuentamos mucho a lo largo del semestre. En el caso de la primera red, la de nuestra casa inteligente, tenia un tipo de res (Privada/Publica) distinto al resto de red global, por tanto Cisco no estaba permitiendo que pudiéramos controlar los dispositivos inteligentes (IoT? a través de cualquier dispositivo en la red. Por otro lado, tuvimos una variedad de problemas con la creación de las vlan del área de oficinas ya que si bien teníamos las dos vlan creadas de manera efectiva al momento de conectar los dispositivos estos tomaban datos de las dos vlan por medio del DHCP.
 
-## Conclusión:
+# Conclusión:
 
 Para finalizar, pudimos darnos cuenta a través de este laboratorio el manejo optimo de red. utilizamos todos los tipos de topología que usamos a lo largo del semestre para crear una red compleja que funciona de manera optima y desde la cual podemos hacer uso de todos los dispositivos de red, adicionalmente pudimos crear una pagina web accesible desde todos los nodos terminales.
 
-## Referencias: 
+# Referencias: 
 
 [1] CommScope. "PVRST compatibility". CommScope. https://docs.commscope.com/bundle/fastiron-08090-l2guide/page/GUID-7809E941-B953-4ABC-AA18-C6D46EC021C0.html (Accedido: Oct. 25, 2022)
 
