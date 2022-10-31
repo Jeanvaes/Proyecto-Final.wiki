@@ -58,6 +58,20 @@ Para dividir las redes nos basamos en la siguiente tabla de asignaciones de VLAN
 
 ![image](https://user-images.githubusercontent.com/99001433/198906752-6e41ab32-2c2d-4c3d-8eff-77111f88d971.png)
 
+Dado el espacio de direcciones IP 191.51.0.0/16, planteamos una división de redes de tal forma que cada subred cuente con 254 clientes.
+
+- El espacio de red nos indica que 16 bits son usados para la porción de red, lo que significa que la máscara de subred original es 255.255.0.0.
+- Primero pasamos el número de hosts (254) a binario, teniendo 11111110, al ser 8 bits los necesarios para representar el número 254 tenemos que reservar 8 bits para el host
+- Para crear la nueva máscara de subred representamos los últimos 8 bits con ceros ya que es la porción del host de la dirección IP, y los 8 bits anteriores a estos los reemplazamos por unos, siendo esta la porción de las VLANs. Teniendo así como máscara de subred 255.255.255.0.
+- Podemos calcular la cantidad de subredes disponibles con este espacio de red usando la operación 2^8 = 256; para el caso de los hosts, mediante la operación 2^8-2 podemos ver que cada VLAN puede tener hasta 254 hosts.
+
+Teniendo así los siguientes espacios para las VLANs a utilizar:
+
+- 191.51.0.0 - 191.51.0.255
+- 191.51.1.0 - 191.51.1.255
+- 191.51.2.0 - 191.51.2.255
+- ...
+
 #### WAN 12.130.2+X.0/24:
 
 Dado el espacio de direcciones IP 12.130.3.0/24, planteamos una división de redes de tal forma que cada subred cuente con 2 clientes.
