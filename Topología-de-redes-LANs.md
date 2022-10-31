@@ -106,11 +106,11 @@ Teniendo así los siguientes espacios para las VLANs a utilizar:
 
 ### 6. Configuración de las LANs:
 
-Para la LAN ‘Mi casa “Inteligente”’, se tuvo en cuenta la información de la siguiente tabla para su configuración.
+Para la LAN ‘Mi casa “Inteligente”’, se tuvo en cuenta la información de la siguiente tabla para su configuración:
 
 ![image](https://user-images.githubusercontent.com/99001433/198913054-5bbd0a17-499f-4684-be07-38aef348e633.png)
 
-Donde todos los dispositivos IoT se conectan a un Home Gateway de forma inalámbrica con el protocolo DHCP y un PC conectado por cable de cobre directo.
+Donde todos los dispositivos IoT se conectan a un Home Gateway de forma inalámbrica con el protocolo DHCP, en cada uno de los dispositivos IoT se configura el servidor IoT donde se coloca la dirección IP del home gateway y un PC conectado por cable de cobre directo.
 
 Mientras que para la WLAN “Oficinas” se tuvo en cuenta la siguiente tabla para realizar la configuración:
 
@@ -123,6 +123,16 @@ El procedimiento realizado para dichas configuraciones consistió en crear una i
 Así mismo se crea un grupo de dispositivos pertenecientes a la VLAN 5 conectados a un Access Point, siendo estos 3 laptops, 1 tablet y 1 smartphone.
 
 ### 7. Acceso a la pagina web:
+
+Para crear poder acceder a una página web desde cualquier red de la topología, se creó un Servidor Web en la red “Servidores” donde se alojan los componentes HTTP que permiten el funcionamiento de la página, (en este caso archivos html y css), de igual manera se configura un Servidor DNS que sirve para traducir la URL de la página la cual es [www.jedielui.net](http://www.jedielui.net/), ingresada en cualquier navegador a la dirección IP del Servidor Web, que es 209.175.101.2.
+
+Podemos comprobar el acceso a la página ingresando la URL de la página web en el navegador de cualquier dispositivo (en este caso, el PC3 de la red "Campus", el Smartphone de la red 'Mi casa "Inteligente"' y el Admin PC de la red "Oficinas"):
+
+![image](https://user-images.githubusercontent.com/99001433/198930230-b5db8a6c-0e4e-4a55-9167-8cae9c7325f3.png)
+
+![image](https://user-images.githubusercontent.com/99001433/198930647-d799b321-3ce8-4f1f-bb95-07dbc3a3c7bf.png)
+
+![image](https://user-images.githubusercontent.com/99001433/198930955-bae5676f-dd6d-42bd-a857-68d276e89ba0.png)
 
 ### 8. Conexión a la Interfaz grafica desde los nodos terminales:
 
