@@ -186,7 +186,17 @@ Switch4: [Switch4_running-config.txt](https://github.com/Jeanvaes/Proyecto-Final
 
 ![image](https://user-images.githubusercontent.com/84819474/198903917-58575127-d16c-471a-b006-04e7a479cc2c.png)
 
-# Análisis:
+# Análisis de Trafico:
+
+**Desde el servidor web hasta los nodos terminales:**
+
+
+![image](https://user-images.githubusercontent.com/84819474/198946441-0ae2fd05-c267-4742-a2ae-28219560144a.png)
+![image](https://user-images.githubusercontent.com/84819474/198946704-94c8ef20-02c5-4212-b900-6120030b0e7a.png)
+![image](https://user-images.githubusercontent.com/84819474/198946824-b32c3c57-650d-468f-8a8d-cb0e33f61ae2.png)
+![image](https://user-images.githubusercontent.com/84819474/198946984-1e28a666-5519-455d-85fe-8161f0dd4edf.png)
+![image](https://user-images.githubusercontent.com/84819474/198947609-666c80ed-58bc-48b3-86f3-2cf5fa8396b9.png)
+
 
 Para este laboratorio presentamos ciertas dificultades con la configuración tanto de la red de Mi Casa como con la de oficinas. Esto seguramente por que poseían una distribución de red que no frecuentamos mucho a lo largo del semestre. En el caso de la primera red, la de nuestra casa inteligente, tenia un tipo de res (Privada/Publica) distinto al resto de red global, por tanto Cisco no estaba permitiendo que pudiéramos controlar los dispositivos inteligentes (IoT? a través de cualquier dispositivo en la red. Por otro lado, tuvimos una variedad de problemas con la creación de las vlan del área de oficinas ya que si bien teníamos las dos vlan creadas de manera efectiva al momento de conectar los dispositivos estos tomaban datos de las dos vlan por medio del DHCP.
 
