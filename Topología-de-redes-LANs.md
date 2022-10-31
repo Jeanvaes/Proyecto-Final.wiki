@@ -118,7 +118,7 @@ Mientras que para la WLAN “Oficinas” se tuvo en cuenta la siguiente tabla pa
 
 Donde existen 2 VLANs: (VLAN 5: 192.168.6.0/24) y (VLAN 200: 192.168.201.0/24).
 
-El procedimiento realizado para dichas configuraciones consistió en crear una interfaz y una WAN donde se configura esta interfaz, el protocolo DHCP y las VLANs.
+El procedimiento realizado para dichas configuraciones consistió en crear una interfaz y una WAN donde se configura esta interfaz, el protocolo DHCP, las VLANs, la máscara de red, la dirección IP, el default gateway.
 
 Así mismo se crea un grupo de dispositivos pertenecientes a la VLAN 5 conectados a un Access Point, siendo estos 3 laptops, 1 tablet y 1 smartphone.
 
