@@ -134,7 +134,21 @@ Podemos comprobar el acceso a la página ingresando la URL de la página web en 
 
 ![image](https://user-images.githubusercontent.com/99001433/198930955-bae5676f-dd6d-42bd-a857-68d276e89ba0.png)
 
-### 8. Conexión a la Interfaz grafica desde los nodos terminales:
+### 8. Conexión a la Interfaz grafica IoT desde los nodos terminales:
+
+Debido a un error, sólo es posible acceder a la interfaz de gestión de dispositivos IoT desde la red ‘Mi casa “Inteligente”’ y no desde las otras redes, posiblemente debido a que la dirección del Home Gateway que debe ser pública, el programa la toma como privada al acceder desde otra red y no permite su conexión.
+
+Podemos ver en las siguientes imágenes como desde el PC0 de la red ‘Mi casa “Inteligente”’ se puede acceder a la interfaz:
+
+![image](https://user-images.githubusercontent.com/99001433/198932330-51aca32c-32a4-437f-98c8-fbc9eb37711f.png)
+
+![image](https://user-images.githubusercontent.com/99001433/198932367-d5dec609-e05b-4c61-aea6-3c8d84a5479c.png)
+
+Mientras que desde el PC1 de la red “Campus” no es posible acceder:
+
+![image](https://user-images.githubusercontent.com/99001433/198932403-6ef3109b-a7ba-4069-8d8c-5c24e0dc253d.png)
+
+![image](https://user-images.githubusercontent.com/99001433/198932417-df5183c9-1dbe-4984-b0a5-d39d6bbe8c04.png)
 
 ### 9. Los PCs de la red “Campus” deben correr un script cliente:
 
